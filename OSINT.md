@@ -7437,6 +7437,8 @@
 - [WhatsMyName Web](https://whatsmyname.app/)
 
 - [Free Username Search](https://www.peekyou.com/username)
+  
+- [Username Search](https://www.user-searcher.com)
 
 ### Telegram
 
