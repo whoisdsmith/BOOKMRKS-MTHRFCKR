@@ -98,6 +98,8 @@
 
 - [DISBOARD](https://disboard.org/)
 
+- [Discord Profile Lookup](https://vaultcord.com/tools/discord-id-lookup)
+
 - [Browse Public Dutch Discord Servers](https://discordservers.com/search/dutch)
 
 - [Discord History search (script)](https://dht.chylex.com/)
