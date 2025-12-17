@@ -1014,6 +1014,7 @@ General Reading Sites*
 * **[Cumcord](https://cumcord.com/)** - *Discord Client Mod / [Discord](https://discord.gg/kkmM5U7YAt)*
 * **[GooseMod](https://goosemod.com/)** - *Modifiable Discord Client / [Firefox](https://addons.mozilla.org/addon/goosemod-for-web/) / [Chrome](https://chrome.google.com/webstore/detail/goosemod-for-web/clgkdcccmbjmjdbdgcigpocfkkjeaeld)*
 * [Discord Servers & Bot Lists](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_discord_server_.2F_bot_lists) - *Discover Servers / Bots*
+* [VaultCord](https://vaultcord.com/tools/discord-id-lookup) *Discord profile lookup using user ID.
 * [DiscordTools](https://discordtools.io/) or [awesome-discord](https://github.com/jacc/awesome-discord) - *Discord Tools*
 * [Ripcord](https://cancel.fm/ripcord/) - *Lighweight Discord & Slack Client / [Tools](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_ripcord_tools)*
 * [ArmCord](https://armcord.smartfridge.space/) - *Lightweight Discord Client / [GitHub](https://github.com/ArmCord/ArmCord)*
