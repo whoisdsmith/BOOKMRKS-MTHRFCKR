@@ -1425,6 +1425,8 @@
 
 #### Wordpress
 
+- [BerqWP - Automatic All-in-One WordPress Speed Optimization Plugin](https://berqwp.com/)
+
 - [PrettyWP - 24/7 WordPress Site Management](https://www.prettywp.com/?ref=producthunt)
 
 - [Voxel: Advanced Dynamic Websites With No Coding Involved.](https://getvoxel.io/?ref=producthunt)
